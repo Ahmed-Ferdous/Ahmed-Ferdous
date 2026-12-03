@@ -1,17 +1,10 @@
-# Hi, I'm Md. Ferdous Ahmed Rishad 👋
-
 ![Rishad Ahmed — AI solution engineering and software development](assets/profile/rishad-ahmed.jpg)
 
-<p align="center">
-  <img src="https://rishadahmed.me/dress/profile.jpg?v=2" alt="Md. Ferdous Ahmed Rishad (Rishad Ahmed)" width="280" style="border-radius: 50%; max-width: 100%;">
-</p>
+<img src="https://rishadahmed.me/dress/profile.jpg?v=2" alt="Md. Ferdous Ahmed Rishad (Rishad Ahmed)" align="right" width="104" style="border-radius: 50%; max-width: 100%;">
 
-<p align="center">
-  <strong>Software Developer · AI Integrations · Full-Stack Engineer</strong><br>
-  <em>Also known as <strong>Rishad Ahmed</strong> — building at the intersection of clean architecture and practical intelligence.</em>
-</p>
+# Md. Ferdous Ahmed Rishad
 
----
+Software developer and full-stack engineer based in Bangladesh. I build web applications and integrate AI into software workflows.
 
 🌐 **Portfolio:** [Md. Ferdous Ahmed Rishad — rishadahmed.me](https://rishadahmed.me/)  
 💼 **LinkedIn:** [Md. Ferdous Ahmed Rishad](https://www.linkedin.com/in/rishadahmeda/)  
