@@ -1,5 +1,7 @@
 # Hi, I'm Md. Ferdous Ahmed Rishad 👋
 
+![Rishad Ahmed — AI solution engineering and software development](assets/profile/rishad-ahmed.jpg)
+
 <p align="center">
   <img src="https://rishadahmed.me/dress/profile.jpg?v=2" alt="Md. Ferdous Ahmed Rishad (Rishad Ahmed)" width="280" style="border-radius: 50%; max-width: 100%;">
 </p>
@@ -31,6 +33,8 @@
 ---
 
 ## Featured Projects
+
+![BugHunter AI — AI-assisted code analysis with the Claude API and React](assets/profile/bughunter-ai.jpg)
 
 | Project | Description |
 |---------|-------------|
