@@ -1,4 +1,4 @@
-![Rishad Ahmed — AI solution engineering and software development](assets/profile/rishad-ahmed.jpg)
+![Rishad Ahmed — AI solution engineering and software development](assets/profile/rishad-ahmed-coral.jpg)
 
 <img src="https://rishadahmed.me/dress/profile.jpg?v=2" alt="Md. Ferdous Ahmed Rishad (Rishad Ahmed)" align="right" width="104" style="border-radius: 50%; max-width: 100%;">
 
@@ -27,7 +27,7 @@ Software developer and full-stack engineer based in Bangladesh. I build web appl
 
 ## Featured Projects
 
-![BugHunter AI — AI-assisted code analysis with the Claude API and React](assets/profile/bughunter-ai.jpg)
+![BugHunter AI — AI-assisted code analysis with the Claude API and React](assets/profile/bughunter-ai-coral.jpg)
 
 | Project | Description |
 |---------|-------------|
